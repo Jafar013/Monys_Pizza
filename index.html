@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2211%22%20fill%3D%22%23c51248%22%2F%3E%3Cpath%20fill%3D%22%23f6efdc%22%20d%3D%22M9%2015h14l9%2017%209-17h14v6h-4v23h4v6H36v-6h4V29l-8%2014h-2l-8-14v15h4v6H9v-6h4V21H9z%22%2F%3E%3C%2Fsvg%3E">
   <title>Mony’s Pizza · Pizzeria e gastronomia a Terno d’Isola</title>
   <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bevan&amp;family=Oswald:wght@600;700&amp;display=swap">
@@ -85,6 +86,16 @@ footer small { grid-column: 1/-1; border-top: 1px solid #8290a8; padding-top: 12
 }
 @media(max-width: 410px) { .top { flex-wrap: wrap; gap: 8px 14px } nav { gap: 10px } .brand { font-size: 1rem } .call { font-size: .9rem; padding: 7px 9px } }
 @media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto } }
+
+nav a { display: inline-flex; align-items: center; min-height: 44px }
+.call, .filters button { min-height: 44px }
+.call { display: inline-flex; align-items: center; gap: .28em }
+@keyframes entra { from { opacity: .2; translate: 0 6px } to { opacity: 1; translate: 0 0 } }
+@media (prefers-reduced-motion: no-preference) {
+  .poster-inner { animation: entra 340ms ease-out }
+  .grid article { animation: entra 190ms ease-out }
+  .button, .call, .filters button { transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease }
+}
 </style>
 </head>
 <body>
